@@ -1,0 +1,637 @@
+<!DOCTYPE html><html dir="ltr" lang="en" class="overflow-y-scroll scroll-smooth"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" type="image/svg+xml" href="/all-in-github/favicon.svg"><link rel="canonical" href="https://byodian.github.io/all-in-github/posts/7797861043/"><meta name="generator" content="Astro v6.4.2"><!-- Font --><style>@font-face{font-family:"Google Sans Code-1a30c214885cb404";src:url("/all-in-github/_astro/fonts/2213c1e7fbe06cc7.woff") format("woff"), url("/all-in-github/_astro/fonts/b87f789471b4c602.ttf") format("truetype");font-display:swap;font-weight:300;font-style:italic;}@font-face{font-family:"Google Sans Code-1a30c214885cb404";src:url("/all-in-github/_astro/fonts/c487dbd9c215141e.woff") format("woff"), url("/all-in-github/_astro/fonts/bb0c016d60298234.ttf") format("truetype");font-display:swap;font-weight:400;font-style:italic;}@font-face{font-family:"Google Sans Code-1a30c214885cb404";src:url("/all-in-github/_astro/fonts/0976c79a1e97c08d.woff") format("woff"), url("/all-in-github/_astro/fonts/b3e69a4f03324880.ttf") format("truetype");font-display:swap;font-weight:500;font-style:italic;}@font-face{font-family:"Google Sans Code-1a30c214885cb404";src:url("/all-in-github/_astro/fonts/3c46d5a1dde2929d.woff") format("woff"), url("/all-in-github/_astro/fonts/0ff1dfaf1dff21d0.ttf") format("truetype");font-display:swap;font-weight:600;font-style:italic;}@font-face{font-family:"Google Sans Code-1a30c214885cb404";src:url("/all-in-github/_astro/fonts/e9aa617e80052f4b.woff") format("woff"), url("/all-in-github/_astro/fonts/d9a5ad8b8018e5de.ttf") format("truetype");font-display:swap;font-weight:700;font-style:italic;}@font-face{font-family:"Google Sans Code-1a30c214885cb404";src:url("/all-in-github/_astro/fonts/5056f1a50e5e7744.woff") format("woff"), url("/all-in-github/_astro/fonts/3e4dac0d0220e48a.ttf") format("truetype");font-display:swap;font-weight:300;font-style:normal;}@font-face{font-family:"Google Sans Code-1a30c214885cb404";src:url("/all-in-github/_astro/fonts/e734307f8c328338.woff") format("woff"), url("/all-in-github/_astro/fonts/ba3036786bf88603.ttf") format("truetype");font-display:swap;font-weight:400;font-style:normal;}@font-face{font-family:"Google Sans Code-1a30c214885cb404";src:url("/all-in-github/_astro/fonts/dfa89044152f7da4.woff") format("woff"), url("/all-in-github/_astro/fonts/39aec4e7fc7cc077.ttf") format("truetype");font-display:swap;font-weight:500;font-style:normal;}@font-face{font-family:"Google Sans Code-1a30c214885cb404";src:url("/all-in-github/_astro/fonts/8bbd58b325585200.woff") format("woff"), url("/all-in-github/_astro/fonts/b33609507afd910d.ttf") format("truetype");font-display:swap;font-weight:600;font-style:normal;}@font-face{font-family:"Google Sans Code-1a30c214885cb404";src:url("/all-in-github/_astro/fonts/035035a9ddbd14aa.woff") format("woff"), url("/all-in-github/_astro/fonts/50fcf54bf575f53f.ttf") format("truetype");font-display:swap;font-weight:700;font-style:normal;}@font-face{font-family:"Google Sans Code-1a30c214885cb404 fallback: Courier New";src:local("Courier New");font-display:swap;font-weight:300;font-style:italic;size-adjust:99.9837%;ascent-override:96.6157%;descent-override:28.6047%;}@font-face{font-family:"Google Sans Code-1a30c214885cb404 fallback: Courier New";src:local("Courier New");font-display:swap;font-weight:400;font-style:italic;size-adjust:99.9837%;ascent-override:96.6157%;descent-override:28.6047%;}@font-face{font-family:"Google Sans Code-1a30c214885cb404 fallback: Courier New";src:local("Courier New");font-display:swap;font-weight:500;font-style:italic;size-adjust:99.9837%;ascent-override:96.6157%;descent-override:28.6047%;}@font-face{font-family:"Google Sans Code-1a30c214885cb404 fallback: Courier New";src:local("Courier New");font-display:swap;font-weight:600;font-style:italic;size-adjust:99.9837%;ascent-override:96.6157%;descent-override:28.6047%;}@font-face{font-family:"Google Sans Code-1a30c214885cb404 fallback: Courier New";src:local("Courier New");font-display:swap;font-weight:700;font-style:italic;size-adjust:99.9837%;ascent-override:96.6157%;descent-override:28.6047%;}@font-face{font-family:"Google Sans Code-1a30c214885cb404 fallback: Courier New";src:local("Courier New");font-display:swap;font-weight:300;font-style:normal;size-adjust:99.9837%;ascent-override:96.6157%;descent-override:28.6047%;}@font-face{font-family:"Google Sans Code-1a30c214885cb404 fallback: Courier New";src:local("Courier New");font-display:swap;font-weight:400;font-style:normal;size-adjust:99.9837%;ascent-override:96.6157%;descent-override:28.6047%;}@font-face{font-family:"Google Sans Code-1a30c214885cb404 fallback: Courier New";src:local("Courier New");font-display:swap;font-weight:500;font-style:normal;size-adjust:99.9837%;ascent-override:96.6157%;descent-override:28.6047%;}@font-face{font-family:"Google Sans Code-1a30c214885cb404 fallback: Courier New";src:local("Courier New");font-display:swap;font-weight:600;font-style:normal;size-adjust:99.9837%;ascent-override:96.6157%;descent-override:28.6047%;}@font-face{font-family:"Google Sans Code-1a30c214885cb404 fallback: Courier New";src:local("Courier New");font-display:swap;font-weight:700;font-style:normal;size-adjust:99.9837%;ascent-override:96.6157%;descent-override:28.6047%;}:root{--font-google-sans-code:"Google Sans Code-1a30c214885cb404","Google Sans Code-1a30c214885cb404 fallback: Courier New",monospace;}</style><!-- Primary meta --><title>---
+title: ANet-2E4S | All in GitHub</title><meta name="title" content="---
+title: ANet-2E4S | All in GitHub"><meta name="description" content><meta name="author" content="BAI YONGJIAN"><link rel="sitemap" href="/all-in-github/sitemap-index.xml"><!-- Open Graph --><meta property="og:type" content="website"><meta property="og:site_name" content="All in GitHub"><meta property="og:title" content="---
+title: ANet-2E4S | All in GitHub"><meta property="og:description" content><meta property="og:url" content="https://byodian.github.io/all-in-github/posts/7797861043/"><meta property="og:image" content="https://byodian.github.io/all-in-github/posts/7797861043/index.png"><!-- Twitter / X --><meta property="twitter:card" content="summary_large_image"><meta property="twitter:url" content="https://byodian.github.io/all-in-github/posts/7797861043/"><meta property="twitter:title" content="---
+title: ANet-2E4S | All in GitHub"><meta property="twitter:description" content><meta property="twitter:image" content="https://byodian.github.io/all-in-github/posts/7797861043/index.png"><!-- RSS autodiscovery --><link rel="alternate" type="application/rss+xml" title="All in GitHub" href="https://byodian.github.io/all-in-github/rss.xml"><!-- Filled at runtime by theme.ts to match the current background colour --><meta name="theme-color" content=""><!-- Extra head content injected by child layouts (e.g. JSON-LD, article meta) -->  <meta property="og:type" content="article"> <meta property="article:published_time" content="2026-12-17T06:53:15.000Z"><meta property="article:modified_time" content="2026-12-17T06:53:15.000Z"><script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"---\ntitle: ANet-2E4S | All in GitHub","image":"https://byodian.github.io/all-in-github/posts/7797861043/index.png","datePublished":"2026-12-17T06:53:15.000Z","dateModified":"2026-12-17T06:53:15.000Z","author":[{"@type":"Person","name":"BAI YONGJIAN","url":"https://byodian.github.io/"}]}</script> <!--
+      Inline FOUC-prevention script: sets data-theme on <html> before
+      the browser paints. Runs synchronously, no defer/async.
+    --><script>
+      (function () {
+        const stored = localStorage.getItem("theme");
+        const prefersDark = window.matchMedia(
+          "(prefers-color-scheme: dark)"
+        ).matches;
+        const theme = stored ?? (prefersDark ? "dark" : "light");
+        const root = document.firstElementChild;
+        root?.setAttribute("data-theme", theme);
+        root?.classList.toggle("dark", theme === "dark");
+        // Expose value so theme.ts can skip re-detection.
+        window.__theme = { value: theme };
+      })();
+    </script><meta name="astro-view-transitions-enabled" content="true"><meta name="astro-view-transitions-fallback" content="animate"><script type="module" src="/all-in-github/_astro/ClientRouter.astro_astro_type_script_index_0_lang.CAqDO0tx.js"></script><link rel="stylesheet" href="/all-in-github/_astro/Footer.BdIq6dAG.css">
+<style>@keyframes astroFadeInOut{0%{opacity:1}to{opacity:0}}@keyframes astroFadeIn{0%{opacity:0;mix-blend-mode:plus-lighter}to{opacity:1;mix-blend-mode:plus-lighter}}@keyframes astroFadeOut{0%{opacity:1;mix-blend-mode:plus-lighter}to{opacity:0;mix-blend-mode:plus-lighter}}@keyframes astroSlideFromRight{0%{transform:translate(100%)}}@keyframes astroSlideFromLeft{0%{transform:translate(-100%)}}@keyframes astroSlideToRight{to{transform:translate(100%)}}@keyframes astroSlideToLeft{to{transform:translate(-100%)}}@media(prefers-reduced-motion){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}[data-astro-transition-scope]{animation:none!important}}
+</style></head> <body class="bg-background font-app text-foreground selection:bg-accent/75 selection:text-accent-foreground flex min-h-svh flex-col">    <a id="skip-to-content" href="#main-content" class="bg-background text-accent absolute inset-s-16 -top-full z-50 px-3 py-2 backdrop-blur-lg transition-all focus:top-4"> Skip to content </a> <header class="app-layout flex flex-col items-center justify-between sm:flex-row"> <div class="border-border bg-background relative flex w-full items-baseline justify-between border-b py-4 sm:items-center sm:py-6"> <a href="/all-in-github/" class="absolute py-1 text-xl leading-8 font-semibold whitespace-nowrap sm:static sm:my-auto sm:text-2xl sm:leading-none"> All in GitHub </a> <nav id="nav-menu" class="flex w-full flex-col items-center sm:ms-2 sm:flex-row sm:justify-end sm:space-x-4 sm:py-0"> <button id="menu-btn" class="focus-outline self-end p-2 sm:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="menu-items" data-label-open="Open menu" data-label-close="Close menu"> <svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="hidden" viewBox="0 0 24 24" id="close-icon"><path stroke="none" d="M0 0h24v24H0z" /><path d="M18 6 6 18M6 6l12 12" /></svg> <svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="icon icon-tabler icons-tabler-outline icon-tabler-menu-deep" viewBox="0 0 24 24" id="menu-icon"><path stroke="none" d="M0 0h24v24H0z" /><path d="M4 6h16M7 12h13M10 18h10" /></svg> </button> <ul id="menu-items" class="[&>li>a]:hover:text-accent mt-4 hidden w-44 grid-cols-2 place-content-center gap-2 sm:mt-0 sm:flex sm:w-auto sm:gap-x-5 sm:gap-y-0 sm:[&>li]:h-8 [&>li>a]:block [&>li>a]:px-4 [&>li>a]:py-3 [&>li>a]:text-center [&>li>a]:font-medium sm:[&>li>a]:px-2 sm:[&>li>a]:py-1"> <li class="col-span-2"> <a href="/all-in-github/posts/" class="active-nav"> Posts </a> </li> <li class="col-span-2"> <a href="/all-in-github/tags/"> Tags </a> </li> <li class="col-span-2"> <a href="/all-in-github/about/"> About </a> </li> <li class="col-span-2"> <a href="/all-in-github/archives/" title="Archives" aria-label="Archives" class="group inline-flex items-center gap-1 hover:text-accent focus-outline flex size-full justify-center p-3 sm:relative sm:size-8 sm:p-0">  <svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="hidden sm:absolute sm:top-1/2 sm:left-1/2 sm:block sm:size-6 sm:-translate-x-1/2 sm:-translate-y-1/2" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="M3 6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v0a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8M10 12h4" /></svg> <span class="sm:sr-only">Archives</span>  </a> </li> <li class="col-span-1 flex items-center justify-center"> <a href="/all-in-github/search/" title="Search" aria-label="Search" class="group inline-flex items-center gap-1 hover:text-accent focus-outline relative size-8">  <svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="absolute top-1/2 left-1/2 size-6 -translate-x-1/2 -translate-y-1/2" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M21 21l-6-6" /></svg> <span class="sr-only">Search</span>  </a> </li> <li class="col-span-1 flex items-center justify-center"> <button id="theme-btn" class="focus-outline hover:[&>svg]:stroke-accent relative size-12 p-4 sm:size-8" title="Toggle theme" aria-label="auto" aria-live="polite"> <svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="absolute top-[50%] left-[50%] translate-[-50%] scale-100 rotate-0 transition-all dark:scale-0 dark:-rotate-90" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="M12 3h.393a7.5 7.5 0 0 0 7.92 12.446A9 9 0 1 1 12 2.992z" /></svg> <svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="absolute top-[50%] left-[50%] translate-[-50%] scale-0 rotate-90 transition-all dark:scale-100 dark:rotate-0" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="M14.828 14.828a4 4 0 1 0-5.656-5.656 4 4 0 0 0 5.656 5.656M6.343 17.657l-1.414 1.414M6.343 6.343 4.929 4.929M17.657 6.343l1.414-1.414M17.657 17.657l1.414 1.414M4 12H2M12 4V2M20 12h2M12 20v2" /></svg> </button> </li> </ul> </nav> </div> </header> <script type="module">function c(){const e=document.querySelector("#menu-btn"),t=document.querySelector("#menu-items"),n=document.querySelector("#menu-icon"),o=document.querySelector("#close-icon");if(!e||!t||!n||!o)return;const r=e.dataset.labelOpen??"Open menu",i=e.dataset.labelClose??"Close menu";e.addEventListener("click",()=>{const s=e.getAttribute("aria-expanded")==="true";e.setAttribute("aria-expanded",s?"false":"true"),e.setAttribute("aria-label",s?r:i),t.classList.toggle("hidden"),t.classList.toggle("grid"),n.classList.toggle("hidden"),o.classList.toggle("hidden")})}function a(){const e=document.getElementById("skip-to-content");e&&e.addEventListener("click",t=>{if(t.defaultPrevented||t.metaKey||t.ctrlKey||t.shiftKey||t.button!==0)return;t.preventDefault();const n=document.getElementById("main-content");n&&(n.setAttribute("tabindex","-1"),n.addEventListener("blur",()=>n.removeAttribute("tabindex"),{once:!0}),n.focus(),n.scrollIntoView({behavior:"smooth"}))})}c();document.addEventListener("astro:after-swap",c);a();document.addEventListener("astro:after-swap",a);</script> <div class="app-layout flex items-center justify-start"><a id="back-button" href="/all-in-github/" class="group inline-flex items-center gap-1 hover:text-accent focus-outline hover:text-foreground/75 -ms-2 mt-8 mb-2"> <svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 rtl:rotate-180" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="m15 6-6 6 6 6" /></svg><span>Go back</span> </a></div><script type="module">function o(){const t=document.querySelector("#back-button"),e=sessionStorage.getItem("backUrl");e&&t&&(t.href=e)}document.addEventListener("astro:page-load",o);o();</script> <main id="main-content" class="app-layout" data-pagefind-body> <h1 style="view-transition-name:p-7797861043" class="text-accent inline-block text-2xl font-bold sm:text-3xl"> ---
+title: ANet-2E4S </h1> <div class="my-2 flex items-center gap-2"> <div class="text-muted-foreground flex items-center gap-x-2"> <svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 min-w-5.5" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM16 3v4M8 3v4M4 11h16M7 14h.013M10.01 14h.005M13.01 14h.005M16.015 14h.005M13.015 17h.005M7.01 17h.005M10.01 17h.005" /></svg>  <time class="text-sm sm:text-base" datetime="2026-12-17T06:53:15.000Z"> 17 Dec, 2026 </time> </div> <span aria-hidden="true" class="text-muted-foreground max-sm:hidden">
+|
+</span> <a href="https://github.com/byodian/all-in-github/edit/main/blog/src/content/blog/2026-12-17_14:53:15_7797861043.md" target="_blank" rel="noopener noreferrer" class="hover:text-accent text-muted-foreground flex justify-baseline gap-1.5 max-sm:hidden"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="M7 7H6a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2v-1" /><path d="M20.385 6.585a2.1 2.1 0 0 0-2.97-2.97L9 12v3h3zM16 5l3 3" /></svg><span>Edit page</span></a> </div> <article id="article" class="mt-8 w-full app-prose max-w-app prose-pre:bg-(--shiki-light-bg) dark:prose-pre:bg-(--shiki-dark-bg)"> <hr>
+<h2 id="title-anet-2e4sm-与-rs-485-现场接线信号反射及-modbus-参数原理解析summary-从物理层-32-台带载上限手拉手线框图与防松工艺到-120ω-终端电阻阻抗匹配及波特率采样错位机制系统梳理工业现场-modbus-rtu-通信的核心原理tags-rs-485-modbus-anet-2e4sm-iot-ai-generated">title: ANet-2E4SM 与 RS-485 现场接线、信号反射及 Modbus 参数原理解析
+summary: 从物理层 32 台带载上限、手拉手线框图与防松工艺，到 120Ω 终端电阻阻抗匹配及波特率采样错位机制，系统梳理工业现场 Modbus RTU 通信的核心原理。
+tags: [RS-485, Modbus, ANet-2E4SM, IoT, AI-generated]</h2>
+<blockquote><p><strong>AI 生成内容（AI-generated content）</strong>：本文由 AI 生成。</p></blockquote>
+<p>本文梳理了 ANet-2E4SM 通信管理机接入多台仪表的工程原理与常见问题：解释了为什么 Modbus 协议支持 247 个地址而 RS-485 单口通常限制为 32 台，给出了手拉手（菊花链）的拓扑线框图与等效电路图，总结了防松工艺与屏蔽双绞线接法，并从阻抗匹配、并联电阻公式推导以及采样时间轴角度拆解了信号反射与波特率不一致导致乱码的原因。</p>
+<h2 id="table-of-contents">Table of contents</h2>
+<p></p><details><summary>Open Table of contents</summary><p></p>
+<ul>
+<li><a href="#1-%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8D%95%E5%8F%A3%E6%9C%80%E5%A4%9A%E6%8E%A5-32-%E5%8F%B0%E8%80%8C%E4%B8%8D%E6%98%AF-255-%E5%8F%B0">1. 为什么单口最多接 32 台，而不是 255 台？</a></li>
+<li><a href="#2-%E6%89%8B%E6%8B%89%E6%89%8B%E8%8F%8A%E8%8A%B1%E9%93%BE%E6%8E%A5%E7%BA%BF%E5%9B%BE%E4%B8%8E%E6%8B%93%E6%89%91%E5%AF%B9%E6%AF%94">2. 手拉手（菊花链）接线图与拓扑对比</a>
+<ul>
+<li><a href="#%E6%8B%93%E6%89%91%E7%BA%BF%E6%A1%86%E5%9B%BE%E7%BA%B5%E5%90%91">拓扑线框图（纵向）</a></li>
+<li><a href="#%E6%8B%93%E6%89%91%E7%BA%BF%E6%A1%86%E5%9B%BE%E6%A8%AA%E5%90%91">拓扑线框图（横向）</a></li>
+<li><a href="#%E7%AD%89%E6%95%88%E7%94%B5%E8%B7%AF%E5%9B%BE%E7%89%A9%E7%90%86%E4%B8%B2%E8%81%94%E7%94%B5%E6%B0%94%E5%B9%B6%E8%81%94">等效电路图（物理串联，电气并联）</a></li>
+<li><a href="#%E5%9B%9B%E7%A7%8D%E5%B8%B8%E8%A7%81%E6%8B%93%E6%89%91%E5%AF%B9%E6%AF%94">四种常见拓扑对比</a></li>
+<li><a href="#%E8%A7%A3%E5%86%B3%E4%B8%80%E8%BF%9B%E4%B8%80%E5%87%BA%E6%8E%A5%E7%BA%BF%E5%8F%98%E6%9D%BE%E7%9A%84%E5%B7%A5%E4%B8%9A%E5%B7%A5%E8%89%BA">解决“一进一出”接线变松的工业工艺</a></li>
+</ul>
+</li>
+<li><a href="#3-%E5%B1%8F%E8%94%BD%E5%8F%8C%E7%BB%9E%E7%BA%BF%E4%B8%8E%E6%8E%92%E6%B5%81%E7%BA%BF%E6%8E%A5%E6%B3%95">3. 屏蔽双绞线与排流线接法</a></li>
+<li><a href="#4-%E4%BF%A1%E5%8F%B7%E5%8F%8D%E5%B0%84%E9%98%BB%E6%8A%97%E7%AA%81%E5%8F%98%E4%B8%8E-120%CF%89-%E7%BB%88%E7%AB%AF%E7%94%B5%E9%98%BB">4. 信号反射、阻抗突变与 120Ω 终端电阻</a>
+<ul>
+<li><a href="#%E7%94%B5%E9%98%BB%E9%98%BB%E6%8A%97%E4%B8%8E%E9%98%BB%E6%8A%97%E7%AA%81%E5%8F%98">电阻、阻抗与阻抗突变</a></li>
+<li><a href="#%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9C%AB%E7%AB%AF%E8%A6%81%E9%A2%9D%E5%A4%96%E5%B9%B6%E8%81%94-120%CF%89-%E7%94%B5%E9%98%BB">为什么末端要额外并联 120Ω 电阻？</a></li>
+<li><a href="#%E9%99%84%E5%BD%95%E5%B9%B6%E8%81%94%E7%94%B5%E9%98%BB%E5%85%AC%E5%BC%8F%E6%8E%A8%E5%AF%BC">附录：并联电阻公式推导</a></li>
+</ul>
+</li>
+<li><a href="#5-%E4%B8%B2%E5%8F%A3%E9%80%9A%E4%BF%A1%E5%8F%82%E6%95%B0%E4%B8%8E%E6%B3%A2%E7%89%B9%E7%8E%87%E9%94%99%E4%BD%8D%E5%8E%9F%E7%90%86">5. 串口通信参数与波特率错位原理</a>
+<ul>
+<li><a href="#%E4%B8%BA%E4%BB%80%E4%B9%88%E6%B3%A2%E7%89%B9%E7%8E%87%E4%B8%8D%E5%90%8C%E4%B8%8D%E8%83%BD%E5%85%88%E5%AD%98%E8%B5%B7%E6%9D%A5%E5%86%8D%E6%85%A2%E6%85%A2%E5%A4%84%E7%90%86">为什么波特率不同不能“先存起来再慢慢处理”？</a></li>
+</ul>
+</li>
+</ul>
+<p></p></details><p></p>
+<h2 id="1-为什么单口最多接-32-台而不是-255-台">1. 为什么单口最多接 32 台，而不是 255 台？</h2>
+<p>这是一个处于通信模型不同层级的限制问题：</p>
+<ul>
+<li><strong>协议层（Modbus RTU）决定“能编多少个号”</strong>：从站地址（Slave ID）占 1 个字节（<code>0 ~ 255</code>），其中 <code>0</code> 是广播地址，<code>1 ~ 247</code> 是有效从站地址，<code>248 ~ 255</code> 为保留地址。因此逻辑地址上限是 <strong>247 个</strong>。</li>
+<li><strong>物理层（RS-485 标准）决定“一根线能背多重”</strong>：早期 TIA/EIA-485 标准规定，一个标准驱动器最多驱动 <strong>32 个单位负载（32 UL）</strong>。所有仪表内部收发器芯片并联挂在 <code>A/B</code> 线上，挂接越多并联总阻抗越小，差分电压会跌破接收阈值（通常为 $\pm 200\text{mV}$），导致丢包或总线瘫痪。虽然现代部分芯片支持 1/4 UL 或 1/8 UL，但工业厂家出于兼容性和抗干扰冗余，通常仍按 <strong>32 台</strong>作为单口带载上限。</li>
+<li><strong>轮询实时性限制</strong>：Modbus RTU 是一问一答的半双工串行轮询。在 <code>9600 bps</code> 下，抄读单台仪表通常需 100<del>200 ms。单口挂 32 台一轮约 3</del>6 秒；若挂 200 多台，一轮就要 30~50 秒，一旦有设备离线触发超时，刷新周期会被拖慢到几分钟。</li>
+</ul>
+<p><strong>扩展方案</strong>：ANet-2E4SM 自带 4 路独立隔离 RS-485 串口（单机即可带 128 台），还可扩展从模块或串接 RS-485 光电隔离中继器来增加带载数量。</p>
+<h2 id="2-手拉手菊花链接线图与拓扑对比">2. 手拉手（菊花链）接线图与拓扑对比</h2>
+<h3 id="拓扑线框图纵向">拓扑线框图（纵向）</h3>
+<pre class="astro-code astro-code-themes min-light night-owl" style="--shiki-light:#24292eff;--shiki-dark:#d6deeb;--shiki-light-bg:#ffffff;--shiki-dark-bg:#011627; overflow-x: auto;--file-name-offset: -0.75rem;" tabindex="0" data-language="text"><code><span class="line"><span>┌───────────────────┐</span></span>
+<span class="line"><span>│    ANet-2E4SM     │</span></span>
+<span class="line"><span>│   (通信管理机)     │</span></span>
+<span class="line"><span>└───┬───────────┬───┘</span></span>
+<span class="line"><span>    │ A (485+)  │ B (485-)</span></span>
+<span class="line"><span>    │           │</span></span>
+<span class="line"><span>┌───┴───────────┴───┐</span></span>
+<span class="line"><span>│     1号仪表       │</span></span>
+<span class="line"><span>└───┬───────────┬───┘</span></span>
+<span class="line"><span>    │ A         │ B</span></span>
+<span class="line"><span>    │           │</span></span>
+<span class="line"><span>┌───┴───────────┴───┐</span></span>
+<span class="line"><span>│     2号仪表       │</span></span>
+<span class="line"><span>└───┬───────────┬───┘</span></span>
+<span class="line"><span>    │ A         │ B</span></span>
+<span class="line"><span>    ┆           ┆</span></span>
+<span class="line"><span>  (中间 3~31号 依此类推)</span></span>
+<span class="line"><span>    ┆           ┆</span></span>
+<span class="line"><span>    │ A         │ B</span></span>
+<span class="line"><span>┌───┴───────────┴───┐</span></span>
+<span class="line"><span>│    32号仪表       │</span></span>
+<span class="line"><span>└───┬───────────┬───┘</span></span>
+<span class="line"><span>    └──[120Ω]───┘</span></span>
+<span class="line"><span>   (仅末端需要时并接)</span></span></code></pre>
+<h3 id="拓扑线框图横向">拓扑线框图（横向）</h3>
+<pre class="astro-code astro-code-themes min-light night-owl" style="--shiki-light:#24292eff;--shiki-dark:#d6deeb;--shiki-light-bg:#ffffff;--shiki-dark-bg:#011627; overflow-x: auto;--file-name-offset: -0.75rem;" tabindex="0" data-language="text"><code><span class="line"><span>┌────────────┐    A    ┌──────────┐    A    ┌──────────┐    A         A    ┌──────────┐</span></span>
+<span class="line"><span>│ ANet-2E4SM ├─────────┤  1号仪表  ├─────────┤  2号仪表  ├─── ··· ─────────┤ 32号仪表  ├──┐</span></span>
+<span class="line"><span>│            ├─────────┤          ├─────────┤          ├─── ··· ─────────┤          ├──┼─[120Ω]</span></span>
+<span class="line"><span>└────────────┘    B    └──────────┘    B    └──────────┘    B         B    └──────────┘  ┘</span></span></code></pre>
+<h3 id="等效电路图物理串联电气并联">等效电路图（物理串联，电气并联）</h3>
+<p>虽然走线是从 1 号串到 32 号，但在电气上所有仪表的接收端（典型阻抗 <code>12kΩ</code>）都是并联在 <code>A</code>、<code>B</code> 两线之间的：</p>
+<pre class="astro-code astro-code-themes min-light night-owl" style="--shiki-light:#24292eff;--shiki-dark:#d6deeb;--shiki-light-bg:#ffffff;--shiki-dark-bg:#011627; overflow-x: auto;--file-name-offset: -0.75rem;" tabindex="0" data-language="text"><code><span class="line"><span>ANet-2E4SM               1号仪表          2号仪表                   32号仪表（末端）</span></span>
+<span class="line"><span>┌──────────┐            ┌───────┐        ┌───────┐                 ┌───────┐</span></span>
+<span class="line"><span>│  RS-485  │   A (D+)   │       │        │       │                 │       │</span></span>
+<span class="line"><span>│  主站    ├───●────────┼───●───┼────────┼───●───┼───  ...  ───────┼───●───┼───┐</span></span>
+<span class="line"><span>│  驱动器  │   │        │   │   │        │   │   │                 │   │   │   │</span></span>
+<span class="line"><span>│          │   │        │  [ ]  │        │  [ ]  │                 │  [ ]  │   │</span></span>
+<span class="line"><span>│          │   │        │ 12kΩ  │        │ 12kΩ  │                 │ 12kΩ  │  [ ] 120Ω</span></span>
+<span class="line"><span>│          │   │        │ (内部)│        │ (内部)│                 │ (内部)│  终端电阻</span></span>
+<span class="line"><span>│          │   │        │   │   │        │   │   │                 │   │   │   │</span></span>
+<span class="line"><span>│          ├───●────────┼───●───┼────────┼───●───┼───  ...  ───────┼───●───┼───┘</span></span>
+<span class="line"><span>│          │   B (D-)   │       │        │       │                 │       │</span></span>
+<span class="line"><span>└──────────┘            └───────┘        └───────┘                 └───────┘</span></span>
+<span class="line"><span>     │</span></span>
+<span class="line"><span>     ┴ PE (屏蔽层仅在此处单点接地，末端悬空)</span></span></code></pre>
+<h3 id="四种常见拓扑对比">四种常见拓扑对比</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th align="left">连接方式</th><th align="left">信号反射与干扰</th><th align="left">终端电阻处理</th><th align="left">施工难度</th><th align="left">适用场景</th></tr></thead><tbody><tr><td align="left"><strong>手拉手（菊花链）</strong></td><td align="left">极小（最优）</td><td align="left">仅末端加 1 颗 $120\Omega$</td><td align="left">较高（需一进一出）</td><td align="left"><strong>所有 RS-485 / CAN 工业总线标配</strong></td></tr><tr><td align="left"><strong>星型连接</strong></td><td align="left">极严重（易瘫痪）</td><td align="left">无法正常加装</td><td align="left">简单（直接拉回机房）</td><td align="left">以太网交换机；485 必须配集线器</td></tr><tr><td align="left"><strong>树型（T型分支）</strong></td><td align="left">随支线变长而恶化</td><td align="left">仅主干末端加 1 颗</td><td align="left">中等</td><td align="left">仅允许支线极短（一般 $&#x3C;0.5\text{m}$）的局部微调</td></tr><tr><td align="left"><strong>环形连接</strong></td><td align="left">需协议控制防环路</td><td align="left">由环网交换机处理</td><td align="left">较高</td><td align="left">工业以太网冗余环网</td></tr></tbody></table>
+<h3 id="解决一进一出接线变松的工业工艺">解决“一进一出”接线变松的工业工艺</h3>
+<p>在手拉手接线中，第 1~31 号仪表的每个 <code>A</code>/<code>B</code> 端子需同时压接进线和出线。一旦松脱，后方仪表会全部掉线。工业现场通常采用以下方案：</p>
+<ol>
+<li><strong>双线管型冷压端头（如 TE0508 / TE1008）</strong>：将进出两根线芯剥皮并排插入同一金属套管压紧成一体，再拧入仪表端子，避免散丝和单根滑脱。</li>
+<li><strong>导轨式弹簧直插端子 + 中心短接片（如 WAGO 2002 / Phoenix Contact PT 2.5）</strong>：主干线接入免螺丝弹簧端子排，通过插拔式短接片连通，再引短线接仪表。抗震动且支持单表离线检修不断网。</li>
+<li><strong>选用双组 485 端子仪表</strong>：内部电路板已将 <code>A1/A2</code>、<code>B1/B2</code> 连通，实现“一孔一线”。</li>
+<li><strong>消除线缆应力与点胶防松</strong>：在距端子 5~10 cm 处用扎带固定线缆，螺丝复紧后点防松胶。</li>
+</ol>
+<h2 id="3-屏蔽双绞线与排流线接法">3. 屏蔽双绞线与排流线接法</h2>
+<p>常见的 RS-485 屏蔽双绞线（如 <code>RVSP</code> / <code>RVVSP</code>）内部通常包含：</p>
+<ul>
+<li><strong>红/黑双绞芯线</strong>：真正传输差分信号的 <code>A</code>（485+）和 <code>B</code>（485-）线，通过绞合抵消外部磁场干扰。</li>
+<li><strong>银色铝箔麦拉带</strong>：全包裹双绞线，屏蔽高频电磁辐射（如变频器、接触器噪声）。</li>
+<li><strong>裸露的银色绞合金属丝（排流线，Drain Wire）</strong>：紧贴铝箔内壁，用于替代易撕裂的铝箔进行可靠接地。</li>
+</ul>
+<p><strong>接地规范（单点接地）</strong>：</p>
+<ul>
+<li>排流线<strong>严禁</strong>接到电表的 <code>A</code>/<code>B</code> 或电源端子上。</li>
+<li>中间仪表处将进出排流线拧紧连通，用绝缘胶带包死悬空，不碰金属外壳。</li>
+<li>整条总线<strong>仅在 ANet-2E4SM 管理机端</strong>将排流线压端子接到保护地排（PE）。</li>
+<li>第 32 号仪表末端剪齐并绝缘包扎，禁止再次接地，防止地电位差产生地环流。</li>
+</ul>
+<h2 id="4-信号反射阻抗突变与-120ω-终端电阻">4. 信号反射、阻抗突变与 120Ω 终端电阻</h2>
+<h3 id="电阻阻抗与阻抗突变">电阻、阻抗与阻抗突变</h3>
+<ul>
+<li><strong>电阻（$R$）</strong>：直流电路里的纯阻力，与信号频率无关。</li>
+<li><strong>特性阻抗（$Z_0$）</strong>：高频方波信号在双绞线上奔跑时感受到的动态综合阻力（受分布电感、分布电容影响）。标准 RS-485 双绞线的特性阻抗通常为 <strong>$120\Omega$</strong>。</li>
+<li><strong>阻抗突变</strong>：信号路径上瞬时阻抗突然变化。例如总线末端悬空（从 $120\Omega$ 突变为电表芯片的 $12\text{k}\Omega$）、星型/长分支分叉（并联阻抗减半），或中途混用普通电源线。</li>
+</ul>
+<h3 id="为什么末端要额外并联-120ω-电阻">为什么末端要额外并联 120Ω 电阻？</h3>
+<p>电表内部 485 接收芯片的输入阻抗很高（通常 $\ge 12\text{k}\Omega$），目的是“高阻偷听”信号、尽量少消耗总线电流。但当信号沿 $120\Omega$ 双绞线跑到末端时，阻抗相差 100 倍，反射系数接近 $+0.98$，绝大部分能量会像回声一样反弹回去，叠加在后续信号上造成波形畸变和 CRC 校验错误。</p>
+<p>在最后一台仪表的 <code>A/B</code> 端子间并联一颗 <strong>$120\Omega$</strong> 电阻后，它与芯片内部的 $12\text{k}\Omega$ 并联：</p>
+<p>$$R_{\text{总}} = \frac{120\Omega \times 12000\Omega}{120\Omega + 12000\Omega} \approx 118.8\Omega$$</p>
+<p>总阻抗依然约等于 $120\Omega$，路径上不再有阻抗突变，信号能量被终端电阻平滑吸收。</p>
+<p><strong>加装时机</strong>：总线总长超过 <strong>100 米</strong>、波特率较高（如 <code>19200 bps</code> 及以上）或出现偶发丢包时加装；短距离（二三十米）低波特率（<code>9600 bps</code>）下通常可不加，避免额外消耗总线驱动电流。</p>
+<h3 id="附录并联电阻公式推导">附录：并联电阻公式推导</h3>
+<p>由并联电路各支路电压相等（$U = U_1 = U_2 = \dots = U_n$）和总电流等于各支路电流之和（$I_{\text{总}} = I_1 + I_2 + \dots + I_n$），代入欧姆定律 $I = \frac{U}{R}$：</p>
+<p>$$\frac{U}{R_{\text{总}}} = \frac{U}{R_1} + \frac{U}{R_2} + \dots + \frac{U}{R_n}$$</p>
+<p>两边同时约去 $U$，即得通用公式：</p>
+<p>$$\frac{1}{R_{\text{总}}} = \frac{1}{R_1} + \frac{1}{R_2} + \dots + \frac{1}{R_n}$$</p>
+<p>两电阻并联时通分取倒数，即得 $R_{\text{总}} = \frac{R_1 \times R_2}{R_1 + R_2}$。</p>
+<h2 id="5-串口通信参数与波特率错位原理">5. 串口通信参数与波特率错位原理</h2>
+<p>在异步串行通信（Modbus RTU）中，没有独立的时钟线，每个字节按 <code>[起始位 0] + [8位数据位] + [校验位(可选)] + [停止位 1]</code> 排成一列发送。</p>
+<ul>
+<li><strong>波特率</strong>：控制通信“语速”，即每秒传输的比特数。国内电表常见为 <code>9600 bps</code>，长距离或强干扰时可降为 <code>4800 bps</code>。</li>
+<li><strong>校验位</strong>：单个字节的基础奇偶检错（<code>None</code> / <code>Even</code> / <code>Odd</code>）。因 Modbus 自带 16 位 CRC 校验，现场多设为 <code>N</code>。</li>
+<li><strong>停止位</strong>：强行将电平拉回高电平，作为字节结束与时钟重新对齐的停顿（常见组合为 <code>8N1</code> 或 <code>8E1</code>）。</li>
+</ul>
+<h3 id="为什么波特率不同不能先存起来再慢慢处理">为什么波特率不同不能“先存起来再慢慢处理”？</h3>
+<p>RS-485 物理层传的不是排队等待取走的数据包，而是随时间一闪而过的电压波形。以 <code>0x03</code>（二进制 <code>0000 0011</code>，低位先发，加上起停位共 10 位）为例：</p>
+<ul>
+<li><strong>管理机（9600 bps）</strong>：每位持续约 <code>0.104 ms</code>，发完整个 <code>0x03</code> 仅需约 <code>1.04 ms</code>。</li>
+<li><strong>电表（1200 bps）</strong>：认为每位持续约 <code>0.833 ms</code>（是管理机的 8 倍长），习惯在每位正中间（<code>0.416 ms</code>、<code>1.25 ms</code>……）采样一次。</li>
+</ul>
+<pre class="astro-code astro-code-themes min-light night-owl" style="--shiki-light:#24292eff;--shiki-dark:#d6deeb;--shiki-light-bg:#ffffff;--shiki-dark-bg:#011627; overflow-x: auto;--file-name-offset: -0.75rem;" tabindex="0" data-language="text"><code><span class="line"><span>时间(ms)   0    0.1  0.2  0.3  0.4  0.5  0.6  0.7  0.8  0.9  1.0  1.1 ...</span></span>
+<span class="line"><span>           │    │    │    │    │    │    │    │    │    │    │    │</span></span>
+<span class="line"><span>9600bps    ┌────┬────┬────┬────┬────┬────┬────┬────┬────┬────┬───────────────</span></span>
+<span class="line"><span>发送的bit: │起0 │ 1  │ 1  │ 0  │ 0  │ 0  │ 0  │ 0  │ 0  │停1 │ (发完恢复空闲高电平 1)</span></span>
+<span class="line"><span>           └────┴────┴────┴────┴────┴────┴────┴────┴────┴────┴───────────────</span></span>
+<span class="line"><span>                                 ▲</span></span>
+<span class="line"><span>                                 │</span></span>
+<span class="line"><span>1200bps                        第1次采样</span></span>
+<span class="line"><span>电表动作:  (看到起始0，          (0.416ms)</span></span>
+<span class="line"><span>           等半位开始采样)        读到: 0</span></span></code></pre>
+<p>当管理机刚发完整个 <code>0x03</code> 时，1200 bps 的电表才刚做完第 1 次采样（还以为自己在读起始位），第 2 次采样（<code>1.25 ms</code>）已经跨到了下一个字节或空闲线上。UART 硬件在“电平还原成字节”这一步就已经失败，缓冲区根本拿不到正确数据，因此管理机和 32 台电表的波特率、数据位、校验位、停止位必须完全一致。</p> </article> <hr class="my-8 border-dashed"> <a href="https://github.com/byodian/all-in-github/edit/main/blog/src/content/blog/2026-12-17_14:53:15_7797861043.md" target="_blank" rel="noopener noreferrer" class="hover:text-accent text-muted-foreground flex justify-baseline gap-1.5 sm:hidden"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="M7 7H6a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2v-1" /><path d="M20.385 6.585a2.1 2.1 0 0 0-2.97-2.97L9 12v3h3zM16 5l3 3" /></svg><span>Edit page</span></a> <div id="btt-btn-container" class="fixed inset-e-4 bottom-8 z-50 md:sticky md:inset-e-auto md:float-end md:me-1 translate-y-14 opacity-0 transition duration-500"> <button data-button="back-to-top" class="group bg-background relative px-2 py-1 size-14 rounded-full shadow-xl md:h-8 md:w-fit md:rounded-md md:shadow-none md:focus-visible:rounded-none md:bg-background/35 md:bg-clip-padding md:backdrop-blur-lg"> <span id="progress-indicator" class="absolute inset-0 -z-10 block size-14 scale-110 rounded-full bg-transparent md:hidden md:h-8 md:rounded-md"></span> <svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block rotate-90 md:hidden" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="M5 12h14M5 12l6 6M5 12l6-6" /></svg> <span class="group-hover:text-accent sr-only text-sm md:not-sr-only"> <svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-4" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="M12 5v14M16 9l-4-4M8 9l4-4" /></svg> Back to top </span> </button> </div> <script data-astro-rerun>
+  function backToTop() {
+    const rootElement = document.documentElement;
+    const btnContainer = document.querySelector("#btt-btn-container");
+    const backToTopBtn = document.querySelector("[data-button='back-to-top']");
+    const progressIndicator = document.querySelector("#progress-indicator");
+
+    if (!rootElement || !btnContainer || !backToTopBtn || !progressIndicator)
+      return;
+
+    backToTopBtn.addEventListener("click", () => {
+      document.body.scrollTop = 0;
+      document.documentElement.scrollTop = 0;
+    });
+
+    let lastVisible = null;
+    function handleScroll() {
+      const scrollTotal = rootElement.scrollHeight - rootElement.clientHeight;
+      const scrollTop = rootElement.scrollTop;
+      const scrollPercent = Math.floor((scrollTop / scrollTotal) * 100);
+
+      progressIndicator.style.setProperty(
+        "background-image",
+        `conic-gradient(var(--accent), var(--accent) ${scrollPercent}%, transparent ${scrollPercent}%)`
+      );
+
+      const isVisible = scrollTop / scrollTotal > 0.3;
+
+      if (isVisible !== lastVisible) {
+        btnContainer.classList.toggle("opacity-100", isVisible);
+        btnContainer.classList.toggle("translate-y-0", isVisible);
+        btnContainer.classList.toggle("opacity-0", !isVisible);
+        btnContainer.classList.toggle("translate-y-14", !isVisible);
+        lastVisible = isVisible;
+      }
+    }
+
+    let ticking = false;
+    document.addEventListener("scroll", () => {
+      if (!ticking) {
+        window.requestAnimationFrame(() => {
+          handleScroll();
+          ticking = false;
+        });
+        ticking = true;
+      }
+    });
+  }
+  backToTop();
+</script> <ul class="mt-4 mb-8 flex flex-wrap gap-4 sm:my-8">  </ul> <div class="flex flex-none flex-col items-center justify-center gap-1 md:items-start"><span class="italic">Share this post:</span><div class="text-center"><a href="https://wa.me/?text=https://byodian.github.io/all-in-github/posts/7797861043/" title="Share this post on Whatsapp" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-1 hover:text-accent scale-90 p-2 hover:rotate-6 sm:p-1"> <svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 scale-125 fill-transparent stroke-current stroke-2 opacity-90 group-hover:fill-transparent sm:scale-110" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="m3 21 1.65-3.8a9 9 0 1 1 3.4 2.9z" /><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0za5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1" /></svg><span class="sr-only">Share this post on Whatsapp</span> </a><a href="https://www.facebook.com/sharer.php?u=https://byodian.github.io/all-in-github/posts/7797861043/" title="Share this post on Facebook" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-1 hover:text-accent scale-90 p-2 hover:rotate-6 sm:p-1"> <svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 scale-125 fill-transparent stroke-current stroke-2 opacity-90 group-hover:fill-transparent sm:scale-110" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="M7 10v4h3v7h4v-7h3l1-4h-4V8a1 1 0 0 1 1-1h3V3h-3a5 5 0 0 0-5 5v2z" /></svg><span class="sr-only">Share this post on Facebook</span> </a><a href="https://x.com/intent/post?url=https://byodian.github.io/all-in-github/posts/7797861043/" title="Share this post on X" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-1 hover:text-accent scale-90 p-2 hover:rotate-6 sm:p-1"> <svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 scale-125 fill-transparent stroke-current stroke-2 opacity-90 group-hover:fill-transparent sm:scale-110" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="m4 4 11.733 16H20L8.267 4zM4 20l6.768-6.768m2.46-2.46L20 4" /></svg><span class="sr-only">Share this post on X</span> </a><a href="https://t.me/share/url?url=https://byodian.github.io/all-in-github/posts/7797861043/" title="Share this post on Telegram" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-1 hover:text-accent scale-90 p-2 hover:rotate-6 sm:p-1"> <svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 scale-125 fill-transparent stroke-current stroke-2 opacity-90 group-hover:fill-transparent sm:scale-110" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="m15 10-4 4 6 6 4-16-18 7 4 2 2 6 3-4" /></svg><span class="sr-only">Share this post on Telegram</span> </a><a href="https://pinterest.com/pin/create/button/?url=https://byodian.github.io/all-in-github/posts/7797861043/" title="Share this post on Pinterest" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-1 hover:text-accent scale-90 p-2 hover:rotate-6 sm:p-1"> <svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 scale-125 fill-transparent stroke-current stroke-2 opacity-90 group-hover:fill-transparent sm:scale-110" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="m8 20 4-9M10.7 14c.437 1.263 1.43 2 2.55 2 2.071 0 3.75-1.554 3.75-4a5 5 0 1 0-9.7 1.7" /><path d="M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0" /></svg><span class="sr-only">Share this post on Pinterest</span> </a><a href="mailto:?subject=See%20this%20post&amp;body=https://byodian.github.io/all-in-github/posts/7797861043/" title="Share this post via email" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-1 hover:text-accent scale-90 p-2 hover:rotate-6 sm:p-1"> <svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 scale-125 fill-transparent stroke-current stroke-2 opacity-90 group-hover:fill-transparent sm:scale-110" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="M3 7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /><path d="m3 7 9 6 9-6" /></svg><span class="sr-only">Share this post via email</span> </a></div></div> <hr class="my-8 border-dashed"> <div data-pagefind-ignore class="my-8 grid grid-cols-1 gap-6 sm:grid-cols-2"> <a href="/all-in-github/posts/7209149628/" class="flex w-full gap-1 hover:opacity-75"> <svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block flex-none rtl:rotate-180" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="M5 12h14M5 12l6 6M5 12l6-6" /></svg> <div> <span>Previous Post</span> <div class="text-accent/85 text-sm">修改 Git 提交信息：amend、rebase、cherry-pick 与 notes 怎么选</div> </div> </a>  </div> </main> <footer class="app-layout mt-auto"> <div class="border-border flex flex-col items-center justify-between border-t py-6 sm:flex-row-reverse sm:py-4"> <div class="flex flex-wrap items-center gap-1"> <a href="https://github.com/byodian/all-in-github" title="All in GitHub on Github" class="group inline-flex items-center gap-1 hover:text-accent p-2 hover:rotate-6 sm:p-1">  <svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 scale-125 fill-transparent stroke-current stroke-2 opacity-90 group-hover:fill-transparent sm:scale-110" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21" /></svg> <span class="sr-only">All in GitHub on Github</span>  </a><a href="https://x.com/username" title="All in GitHub on X" class="group inline-flex items-center gap-1 hover:text-accent p-2 hover:rotate-6 sm:p-1">  <svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 scale-125 fill-transparent stroke-current stroke-2 opacity-90 group-hover:fill-transparent sm:scale-110" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="m4 4 11.733 16H20L8.267 4zM4 20l6.768-6.768m2.46-2.46L20 4" /></svg> <span class="sr-only">All in GitHub on X</span>  </a><a href="https://www.linkedin.com/in/username/" title="All in GitHub on Linkedin" class="group inline-flex items-center gap-1 hover:text-accent p-2 hover:rotate-6 sm:p-1">  <svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 scale-125 fill-transparent stroke-current stroke-2 opacity-90 group-hover:fill-transparent sm:scale-110" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="M8 11v5M8 8v.01M12 16v-5M16 16v-3a2 2 0 1 0-4 0" /><path d="M3 7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z" /></svg> <span class="sr-only">All in GitHub on Linkedin</span>  </a><a href="mailto:yourmail@gmail.com" title="Send an email to All in GitHub" class="group inline-flex items-center gap-1 hover:text-accent p-2 hover:rotate-6 sm:p-1">  <svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 scale-125 fill-transparent stroke-current stroke-2 opacity-90 group-hover:fill-transparent sm:scale-110" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z" /><path d="M3 7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /><path d="m3 7 9 6 9-6" /></svg> <span class="sr-only">Send an email to All in GitHub</span>  </a> </div> <div class="my-2 flex flex-col items-center whitespace-nowrap sm:flex-row"> <span>Copyright &#169; 2026</span> <span class="hidden sm:inline">&nbsp;|&nbsp;</span> <span>All rights reserved.</span> </div> </div> </footer>   <script type="module">const c="theme",r="light",n="dark";function s(){const e=localStorage.getItem(c);return e||(window.matchMedia("(prefers-color-scheme: dark)").matches?n:r)}let t=window.__theme?.value??s();function a(){localStorage.setItem(c,t),m()}function m(){const e=document.firstElementChild;e?.setAttribute("data-theme",t),e?.classList.toggle("dark",t===n),document.querySelector("#theme-btn")?.setAttribute("aria-label",t);const o=window.getComputedStyle(document.body).backgroundColor;document.querySelector("meta[name='theme-color']")?.setAttribute("content",o)}function d(){m(),document.querySelector("#theme-btn")?.addEventListener("click",()=>{t=t===r?n:r,a()})}d();document.addEventListener("astro:after-swap",d);document.addEventListener("astro:before-swap",e=>{const o=document.querySelector("meta[name='theme-color']")?.getAttribute("content");o&&e.newDocument.querySelector("meta[name='theme-color']")?.setAttribute("content",o)});window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change",({matches:e})=>{t=e?n:r,a()});</script> </body> </html> <script data-astro-rerun>
+  function createProgressBar() {
+    const progressContainer = document.createElement("div");
+    progressContainer.className =
+      "progress-container fixed top-0 z-10 h-1 w-full bg-background";
+
+    const progressBar = document.createElement("div");
+    progressBar.className = "progress-bar h-1 w-0 bg-accent";
+    progressBar.id = "myBar";
+
+    progressContainer.appendChild(progressBar);
+    document.body.appendChild(progressContainer);
+  }
+  createProgressBar();
+
+  function updateScrollProgress() {
+    document.addEventListener("scroll", () => {
+      const winScroll =
+        document.body.scrollTop || document.documentElement.scrollTop;
+      const height =
+        document.documentElement.scrollHeight -
+        document.documentElement.clientHeight;
+      const scrolled = (winScroll / height) * 100;
+      if (document) {
+        const myBar = document.getElementById("myBar");
+        if (myBar) {
+          myBar.style.width = scrolled + "%";
+        }
+      }
+    });
+  }
+  updateScrollProgress();
+
+  function addHeadingLinks() {
+    const headings = Array.from(
+      document.querySelectorAll("h2, h3, h4, h5, h6")
+    );
+    for (const heading of headings) {
+      heading.classList.add("group");
+      const link = document.createElement("a");
+      link.className =
+        "heading-link ms-2 no-underline opacity-75 md:opacity-0 md:group-hover:opacity-100 md:focus:opacity-100";
+      link.href = "#" + heading.id;
+
+      const span = document.createElement("span");
+      span.ariaHidden = "true";
+      span.innerText = "#";
+      link.appendChild(span);
+      heading.appendChild(link);
+    }
+  }
+  addHeadingLinks();
+
+  function attachCopyButtons() {
+    const copyButtonLabel = "Copy";
+    const codeBlocks = Array.from(document.querySelectorAll("pre"));
+
+    for (const codeBlock of codeBlocks) {
+      const wrapper = document.createElement("div");
+      wrapper.style.position = "relative";
+
+      const computedStyle = getComputedStyle(codeBlock);
+      const hasFileNameOffset =
+        computedStyle.getPropertyValue("--file-name-offset").trim() !== "";
+
+      const topClass = hasFileNameOffset
+        ? "top-(--file-name-offset)"
+        : "-top-3";
+
+      const copyButton = document.createElement("button");
+      copyButton.className = `copy-code absolute end-3 ${topClass} rounded bg-muted border border-muted px-2 py-1 text-xs leading-4 text-foreground font-medium`;
+      copyButton.innerHTML = copyButtonLabel;
+      codeBlock.setAttribute("tabindex", "0");
+      codeBlock.appendChild(copyButton);
+
+      codeBlock?.parentNode?.insertBefore(wrapper, codeBlock);
+      wrapper.appendChild(codeBlock);
+
+      copyButton.addEventListener("click", async () => {
+        await copyCode(codeBlock, copyButton);
+      });
+    }
+
+    async function copyCode(block, button) {
+      const code = block.querySelector("code");
+      const text = code?.innerText;
+
+      await navigator.clipboard.writeText(text ?? "");
+
+      button.innerText = "Copied";
+
+      setTimeout(() => {
+        button.innerText = copyButtonLabel;
+      }, 700);
+    }
+  }
+  attachCopyButtons();
+
+  /** Accessible image lightbox for article images. */
+  function initLightbox() {
+    const article = document.getElementById("article");
+    if (!article) return;
+
+    const prefersReducedMotion = () =>
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    let overlay = null;
+    let lastFocused = null;
+
+    // Defer attribute mutations so they don't push the LCP timestamp.
+    // Event listeners below use delegation and don't need the attributes to exist yet.
+    requestAnimationFrame(() => {
+      const images = Array.from(article.querySelectorAll("img"));
+      for (const image of images) {
+        if (image.closest("a")) continue;
+        image.setAttribute("role", "button");
+        image.setAttribute("tabindex", "0");
+        image.setAttribute("aria-haspopup", "dialog");
+        image.setAttribute(
+          "aria-label",
+          image.alt ? `Zoom image: ${image.alt}` : "Zoom image"
+        );
+      }
+    });
+
+    function open(src, alt, trigger) {
+      if (overlay) return;
+      lastFocused = trigger ?? document.activeElement;
+
+      overlay = document.createElement("div");
+      overlay.setAttribute("role", "dialog");
+      overlay.setAttribute("aria-modal", "true");
+      overlay.setAttribute(
+        "aria-label",
+        alt ? `Image preview: ${alt}` : "Image preview"
+      );
+      overlay.className =
+        "fixed inset-0 z-50 flex cursor-zoom-out items-center justify-center bg-black/70 backdrop-blur-sm opacity-0 transition-opacity duration-200 motion-reduce:transition-none";
+
+      const closeButton = document.createElement("button");
+      closeButton.type = "button";
+      closeButton.setAttribute("aria-label", "Close image preview");
+      closeButton.className =
+        "absolute end-4 top-4 rounded p-2 text-3xl leading-none text-white";
+      closeButton.innerHTML = "&#10005;";
+      closeButton.addEventListener("click", close);
+
+      const image = document.createElement("img");
+      image.src = src;
+      image.alt = "";
+      image.className =
+        "max-h-[90dvh] max-w-[90dvw] cursor-default object-contain";
+
+      overlay.append(closeButton, image);
+      overlay.addEventListener("click", e => {
+        if (e.target === overlay && currentScale <= 1) close();
+      });
+
+      let currentScale = 1;
+      let translateX = 0;
+      let translateY = 0;
+      let initialDist = 0;
+      let initialScale = 1;
+      let panStartX = 0;
+      let panStartY = 0;
+      let panStartTranslateX = 0;
+      let panStartTranslateY = 0;
+      let lastTapTime = 0;
+
+      function applyTransform() {
+        image.style.transform = `scale(${currentScale}) translate(${translateX}px, ${translateY}px)`;
+      }
+
+      function resetTransform() {
+        currentScale = 1;
+        translateX = 0;
+        translateY = 0;
+        image.style.transform = "";
+      }
+
+      overlay.addEventListener(
+        "touchstart",
+        e => {
+          const t = e.touches;
+          if (t.length === 2) {
+            initialDist = Math.hypot(
+              t[1].clientX - t[0].clientX,
+              t[1].clientY - t[0].clientY
+            );
+            initialScale = currentScale;
+          } else if (t.length === 1) {
+            const now = Date.now();
+            if (now - lastTapTime < 300) {
+              e.preventDefault();
+              if (currentScale > 1) {
+                resetTransform();
+              } else {
+                currentScale = 2;
+                translateX = 0;
+                translateY = 0;
+                applyTransform();
+              }
+              lastTapTime = 0;
+              panStartX = t[0].clientX;
+              panStartY = t[0].clientY;
+              panStartTranslateX = translateX;
+              panStartTranslateY = translateY;
+            } else {
+              lastTapTime = now;
+              if (currentScale > 1) {
+                panStartX = t[0].clientX;
+                panStartY = t[0].clientY;
+                panStartTranslateX = translateX;
+                panStartTranslateY = translateY;
+              }
+            }
+          }
+        },
+        { passive: false }
+      );
+
+      overlay.addEventListener(
+        "touchmove",
+        e => {
+          const t = e.touches;
+          if (t.length === 2) {
+            e.preventDefault();
+            const dist = Math.hypot(
+              t[1].clientX - t[0].clientX,
+              t[1].clientY - t[0].clientY
+            );
+            currentScale = Math.min(
+              4,
+              Math.max(1, initialScale * (dist / initialDist))
+            );
+            applyTransform();
+          } else if (t.length === 1) {
+            if (currentScale > 1) {
+              e.preventDefault();
+              translateX =
+                panStartTranslateX + (t[0].clientX - panStartX) / currentScale;
+              translateY =
+                panStartTranslateY + (t[0].clientY - panStartY) / currentScale;
+              const maxX = Math.max(
+                0,
+                (image.clientWidth - overlay.clientWidth / currentScale) / 2
+              );
+              const maxY = Math.max(
+                0,
+                (image.clientHeight - overlay.clientHeight / currentScale) / 2
+              );
+              translateX = Math.min(maxX, Math.max(-maxX, translateX));
+              translateY = Math.min(maxY, Math.max(-maxY, translateY));
+              applyTransform();
+            } else {
+              e.preventDefault();
+            }
+          }
+        },
+        { passive: false }
+      );
+
+      overlay.addEventListener("touchend", e => {
+        if (e.touches.length === 0 && currentScale <= 1.05) {
+          resetTransform();
+        }
+      });
+
+      overlay.addEventListener("touchcancel", e => {
+        if (e.touches.length === 0 && currentScale <= 1.05) {
+          resetTransform();
+        }
+      });
+
+      document.body.appendChild(overlay);
+      document.body.style.overflow = "hidden";
+      document.addEventListener("keydown", onKeyDown);
+      window.__closeLightbox = close;
+
+      requestAnimationFrame(() => overlay?.classList.add("opacity-100"));
+      closeButton.focus();
+    }
+
+    function close() {
+      if (!overlay) return;
+      const el = overlay;
+      overlay = null;
+      window.__closeLightbox = null;
+
+      document.removeEventListener("keydown", onKeyDown);
+      document.body.style.overflow = "";
+      lastFocused?.focus();
+      lastFocused = null;
+
+      if (prefersReducedMotion()) {
+        el.remove();
+        return;
+      }
+      const remove = () => el.remove();
+      el.addEventListener("transitionend", remove, { once: true });
+      setTimeout(remove, 250); // fallback in case transitionend never fires
+      el.classList.remove("opacity-100");
+    }
+
+    function onKeyDown(e) {
+      if (e.key === "Escape") {
+        close();
+      } else if (e.key === "Tab") {
+        trapFocus(e);
+      }
+    }
+
+    // Keep keyboard focus inside the open dialog.
+    function trapFocus(e) {
+      if (!overlay) return;
+      const focusables = overlay.querySelectorAll(
+        'a[href], button, [tabindex]:not([tabindex="-1"])'
+      );
+      if (focusables.length === 0) return;
+      const first = focusables[0];
+      const last = focusables[focusables.length - 1];
+      if (e.shiftKey && document.activeElement === first) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && document.activeElement === last) {
+        e.preventDefault();
+        first.focus();
+      }
+    }
+
+    function triggerFromEvent(e) {
+      const image = e.target.closest("img");
+      if (!image || !article.contains(image) || image.closest("a")) return null;
+      return image;
+    }
+
+    function activate(image) {
+      open(image.currentSrc || image.src, image.alt, image);
+    }
+
+    article.addEventListener("click", e => {
+      const image = triggerFromEvent(e);
+      if (!image) return;
+      e.preventDefault();
+      activate(image);
+    });
+
+    article.addEventListener("keydown", e => {
+      if (e.key !== "Enter" && e.key !== " " && e.key !== "Spacebar") return;
+      const image = triggerFromEvent(e);
+      if (!image) return;
+      e.preventDefault();
+      activate(image);
+    });
+  }
+  initLightbox();
+
+  if (!window.__lightboxSwapBound) {
+    window.__lightboxSwapBound = true;
+    document.addEventListener("astro:before-swap", () =>
+      window.__closeLightbox?.()
+    );
+  }
+
+  document.addEventListener("astro:after-swap", () =>
+    window.scrollTo({ left: 0, top: 0, behavior: "instant" })
+  );
+</script>
